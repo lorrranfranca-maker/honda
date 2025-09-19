@@ -1,6 +1,6 @@
 body{ font-family:  Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;}
 /*estilo padrão */
-.conteiner{
+.conteiner1{
     max-width: 1024px;
     margin: 0 auto;
     display: flex;
@@ -46,6 +46,7 @@ display: flex;
     background-color: #f7f7f7;
     background-position: 100%;
     background-size: cover;
+    
 
 }
 h1{
@@ -73,22 +74,28 @@ text-align: center;
     width: 400px;
 
 }
+.mobile{
+    display: none;
+}
 .box h2{
     font-size: 24px;
     text-align: left;
     font-weight:bold;
     
 }
-#conteiner1{
+#conteiner{
     max-width: 1024px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+  
+    
 }
 
-@media screen and (max-width:1000px){
-#menu{ 
+@media screen and (max-width:1000px)
+{
+menu{ 
 width: 100%;
 height: auto;
 
@@ -96,10 +103,10 @@ height: auto;
 .banner{
     width: 100%;
    height: auto;
-
+    align-items: center;
    
 }
-#conteiner1{
+.conteiner{
     flex-direction: column;
   
 
@@ -107,19 +114,19 @@ height: auto;
 .box{
     width: 100%;
     height: auto;
+  
 
 }
 
-.conteiner{
+#conteiner1{
     flex-direction: column;
     height: auto;
-    display: flex;
+ 
 }
 .botão{
-    width: 80%;
+    
     padding: 12px 20px;
-    justify-content: center;
-    display: flex;
+   
 }
 h1{
     font-size: 35px;
@@ -135,5 +142,11 @@ h2{
 }
 .logo{
     width: 200px;
+}
+.desktop{
+        display: none;
+}
+.mobile{
+        display: block;
 }
 }
